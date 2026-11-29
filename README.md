@@ -4,7 +4,7 @@
 
 Run a team of named AI coding agents on your own computer, led by Bayon.
 
-[![Latest release](https://img.shields.io/github/v/release/vnc-system/vnc-desk-releases?include_prereleases&label=Latest&style=flat-round)](https://github.com/vnc-system/vnc-desk-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/vnc-system/vnc-desk-releases?label=Latest&style=flat-round&cacheSeconds=3600)](https://github.com/vnc-system/vnc-desk-releases/releases/latest)
 
 </div>
 
